@@ -1,0 +1,11 @@
+torch
+diffusers
+transformers
+accelerate
+sentencepiece
+safetensors
+fastapi
+uvicorn
+pillow
+huggingface_hub
+python-dotenv
